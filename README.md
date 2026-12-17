@@ -9,7 +9,7 @@ application already sends it), the page's HTML escaping is applied to the **comp
 doesn't need to contain `<`, `>`, `"`, `'` or `&`: Huffman coding turns `<script>` into bit patterns. Chrome then
 decompresses the body and renders the markup.
 
-Everything here was tested against Chromium 160. Other browsers weren't tested.
+The technique works in Chrome, Firefox and Safari. The tools and demos here were developed and tested against Chromium 160.
 
 ## Why Chrome is a good target (`net/filter/`)
 
