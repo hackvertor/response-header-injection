@@ -2,6 +2,8 @@
 
 Tools from the research post *"What damage can you do with response header injection?"*.
 
+Research: http://portswigger.net/research/response-header-injection
+
 The idea: if you can make a browser apply `Content-Encoding` to a response (by injecting the header, or because the
 application already sends it), the page's HTML escaping is applied to the **compressed** bytes. A compressed stream
 doesn't need to contain `<`, `>`, `"`, `'` or `&`: Huffman coding turns `<script>` into bit patterns. Chrome then
